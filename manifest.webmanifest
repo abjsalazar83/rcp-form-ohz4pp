@@ -88,5 +88,21 @@
     "productivity",
     "utilities"
   ],
-  "prefer_related_applications": false
+  "prefer_related_applications": false,
+  "screenshots": [
+    {
+      "src": "screenshot-1.webp",
+      "sizes": "390x844",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Relatório de viatura (RCP) no telemóvel"
+    },
+    {
+      "src": "screenshot-1.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Relatório de viatura (RCP) no telemóvel"
+    }
+  ]
 }
