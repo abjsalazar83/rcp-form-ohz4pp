@@ -1,9 +1,9 @@
-/* Cooperativa — service worker v22.5.39
+/* Cooperativa — service worker v22.5.40
    Estáticos (app, ícones, pdf-lib, leaflet, qrcode, modelo RCP): Cache First com pré-cache por versão.
    Navegação: Network First com 3 s de limite; sem rede responde a app guardada.
    Supabase (outra origem, com cabeçalhos apikey/x-coop-part/x-coop-admin): só rede, nunca guardado em cache.
    A fila de sincronização cifrada da app trata do envio quando houver rede. */
-const V="rcp-v22-5-39";
+const V="rcp-v22-5-40";
 const CORE=["./","index.html","manifest.webmanifest","icon.svg","icon-192.png","icon-512.png","icon-maskable-192.png","icon-maskable-512.png","icon-180.png"];
 const LAZY=["pdf-lib.min.js","qrcode.min.js","leaflet.js","leaflet.css","rcp-modelo.pdf","sc-ocorrencia.png","sc-pdf.png","sc-viatura.png","sc-colega.png","screenshot-1.webp","screenshot-1.png","ocr/tesseract.min.js","ocr/worker.min.js","ocr/tesseract-core-lstm.wasm.js","ocr/por.traineddata.gz"];
 const NAV_TIMEOUT=3000;
